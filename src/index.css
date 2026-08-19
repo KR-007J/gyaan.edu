@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #14120E;
+    --surface-1: #1C1A15;
+    --surface-2: #24221C;
+    --surface-3: #2C2922;
+    --accent-terracotta: #CC785C;
+    --accent-clay: #D97757;
+    --text-sand: #EDE8E2;
+    --text-muted: #9E978E;
+    --border-subtle: rgba(237, 232, 226, 0.08);
+  }
+
+  body {
+    background-color: #14120E;
+    color: #EDE8E2;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Newsreader', 'Instrument Serif', Georgia, serif;
+  }
+}
+
+/* Claude Editorial Warm Surfaces */
+.claude-glass {
+  background: rgba(28, 26, 21, 0.82);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(237, 232, 226, 0.08);
+  box-shadow: 0 16px 40px 0 rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+}
+
+.claude-card {
+  background: #1C1A15;
+  border: 1px solid rgba(237, 232, 226, 0.08);
+  box-shadow: 0 10px 30px 0 rgba(0, 0, 0, 0.4);
+}
+
+.glow-terracotta {
+  box-shadow: 0 0 50px -10px rgba(204, 120, 92, 0.18);
+}
+
+/* Minimal Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #14120E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(237, 232, 226, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(204, 120, 92, 0.4);
+}
